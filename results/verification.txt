@@ -1,0 +1,26 @@
+GCC 15.1.0 / C++20
+PASS help
+259 bytes
+PASS sample
+241 bytes
+PASS compact
+992 bytes
+PASS full
+838 bytes
+PASS deps
+72 bytes
+PASS root-a
+72 bytes
+PASS root-b
+PASS same-file
+PASS invalid-width
+PASS cycle
+PASS syntax
+PASS output protection and cleanup
+749 bytes
+27133 bytes
+PASS mci
+PASS mci-full
+11898 bytes
+PASS graph
+All selected checks passed.
